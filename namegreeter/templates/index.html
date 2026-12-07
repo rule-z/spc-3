@@ -1,0 +1,38 @@
+<!DOCTYPE ht		ml>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+	<meta http-equive="x-ua-compatible" content="IE=Edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Greeting App</title>
+	
+	{% load static %}
+	<link rel="stylesheet" href="{% static 'namegreeter/styles.css' %}">
+</head>
+<body>
+	<main>
+		<h1 class="visually-hidden">Greeting App</h1>
+		
+		<div class="name-greeter">
+			{% if latest_name %}
+				<h2 class="name-greeter-title">Здравствуте, {{ latest_name }}!<br>С возвращением.</h2>
+			{% else %}
+				<h2 class="name-greeter-title">Здравствуйте!<br>Пожалуйста представьтесь.</h2>
+			{% endif %}
+		
+			<form class="name-greeter_form" method="post">
+				{% csrf_token %}
+				
+				<label for="name-input">Имя:</label>
+				{{ form.name }}
+
+				{% if form.name.errors %}
+					<div class="name-greeter_form-error">{{ form.name.errors.0 }}</div>
+				{% endif %}
+		
+				<button type="submit" class="button name-greeter_form-submit" aria-label="Отправить">Submit</button>
+			</form>
+		</div>
+	</main>
+</body>
+</html>
