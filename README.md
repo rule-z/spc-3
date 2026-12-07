@@ -51,13 +51,9 @@
 
 **Windows (CMD/PowerShell):**
 
-`py manage.py makemigrations`
-
 `py manage.py migrate`
 
 **macOS/Linux:**
-
-`python3 manage.py makemigrations`
 
 `python3 manage.py migrate`
 
