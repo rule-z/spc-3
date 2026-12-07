@@ -29,7 +29,7 @@
 
 **macOS/Linux:**
 
-`python -m venv .venv`
+`python3 -m venv .venv`
 
 **3. Активировать виртуальное окружение:**
 
@@ -57,9 +57,9 @@
 
 **macOS/Linux:**
 
-`python manage.py makemigrations`
+`python3 manage.py makemigrations`
 
-`python manage.py migrate`
+`python3 manage.py migrate`
 
 **6. Запустить сервер разработки:**
 
@@ -69,7 +69,7 @@
 
 **macOS/Linux:**
 
-`python manage.py runserver`
+`python3 manage.py runserver`
 
 **7. Открыть в браузере:**
 
