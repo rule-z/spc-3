@@ -51,17 +51,29 @@
 
 **Windows (CMD/PowerShell):**
 
-`py manage.py makemigrations`
-
 `py manage.py migrate`
 
 **macOS/Linux:**
 
-`python3 manage.py makemigrations`
-
 `python3 manage.py migrate`
 
-**6. Запустить сервер разработки:**
+**6. Добавить суперпользователя для доступа в панель управления:**
+
+**Windows (CMD/PowerShell):**
+
+`py manage.py createsuperuser`
+
+**macOS/Linux:**
+
+`python3 manage.py createsuperuser`
+
+Имя пользователя `admin`
+Адрес электронной почты: `admin@example.com`
+Password: `admin`
+Password (again): `admin`
+Bypass password validation and create user anyway? [y/N]: y
+
+**7. Запустить сервер разработки:**
 
 **Windows (CMD/PowerShell):**
 
@@ -71,7 +83,7 @@
 
 `python3 manage.py runserver`
 
-**7. Открыть в браузере:**
+**8. Открыть в браузере:**
 
 `http://127.0.0.1:8000/`
 
