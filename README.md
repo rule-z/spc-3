@@ -61,7 +61,7 @@
 
 `python3 manage.py migrate`
 
-**7. Добавить суперпользователя для доступа в панель управления:**
+**6. Добавить суперпользователя для доступа в панель управления:**
 
 `py manage.py createsuperuser`
 
@@ -71,7 +71,7 @@ Password: `admin`
 Password (again): `admin`
 Bypass password validation and create user anyway? [y/N]: y
 
-**6. Запустить сервер разработки:**
+**7. Запустить сервер разработки:**
 
 **Windows (CMD/PowerShell):**
 
@@ -81,7 +81,7 @@ Bypass password validation and create user anyway? [y/N]: y
 
 `python3 manage.py runserver`
 
-**7. Открыть в браузере:**
+**8. Открыть в браузере:**
 
 `http://127.0.0.1:8000/`
 
