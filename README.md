@@ -23,6 +23,12 @@
 
 **2. Создать виртуальное окружение:**
 
+**Windows (CMD/PowerShell):**
+
+`py -m venv .venv`
+
+**macOS/Linux:**
+
 `python -m venv .venv`
 
 **3. Активировать виртуальное окружение:**
