@@ -61,6 +61,16 @@
 
 `python3 manage.py migrate`
 
+**7. Добавить суперпользователя для доступа в панель управления:**
+
+`py manage.py createsuperuser`
+
+Имя пользователя `admin`
+Адрес электронной почты: `admin@example.com`
+Password: `admin`
+Password (again): `admin`
+Bypass password validation and create user anyway? [y/N]: y
+
 **6. Запустить сервер разработки:**
 
 **Windows (CMD/PowerShell):**
