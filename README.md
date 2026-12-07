@@ -49,11 +49,25 @@
 
 **5. Применить миграции — создать таблицы в базе данных SQLite:**
 
+**Windows (CMD/PowerShell):**
+
+`py manage.py makemigrations`
+
+`py manage.py migrate`
+
+**macOS/Linux:**
+
 `python manage.py makemigrations`
 
 `python manage.py migrate`
 
 **6. Запустить сервер разработки:**
+
+**Windows (CMD/PowerShell):**
+
+`py manage.py runserver`
+
+**macOS/Linux:**
 
 `python manage.py runserver`
 
