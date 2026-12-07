@@ -59,7 +59,13 @@
 
 **6. Добавить суперпользователя для доступа в панель управления:**
 
+**Windows (CMD/PowerShell):**
+
 `py manage.py createsuperuser`
+
+**macOS/Linux:**
+
+`python3 manage.py createsuperuser`
 
 Имя пользователя `admin`
 Адрес электронной почты: `admin@example.com`
