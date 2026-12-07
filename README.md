@@ -23,65 +23,39 @@
 
 **2. Создать виртуальное окружение:**
 
-**Windows (CMD/PowerShell):**
-
-`py -m venv .venv`
-
-**macOS/Linux:**
-
-`python3 -m venv .venv`
+| ОС | Способ ввода | Команда |
+| ---------- | -------------- | ----------------------- |
+| Windows    | CMD/PowerShell | `py -m venv .venv`      |
+| Unix\macOS | Terminal       | `python3 -m venv .venv` |
 
 **3. Активировать виртуальное окружение:**
 
-**Windows (CMD/PowerShell):**
-
-`.venv\Scripts\activate`
-
-**macOS/Linux:**
-
-`source .venv/bin/activate`
+| ОС | Способ ввода | Команда |
+| ---------- | -------------- | --------------------------- |
+| Windows    | CMD/PowerShell | `.venv\Scripts\activate`    |
+| Unix\macOS | Terminal       | `source .venv/bin/activate` |
 
 После активации в начале строки терминала появится `(.venv)`.
 
 **4. Установить зависимости:**
 
-`pip install -r requirements.txt`
+| ОС | Способ ввода | Команда |
+| ------ | ----------------------- | -------------------------------- |
+| All    | CMD/PowerShell/Terminal |`pip install -r requirements.txt` |
 
 **5. Применить миграции — создать таблицы в базе данных SQLite:**
 
-**Windows (CMD/PowerShell):**
+| ОС | Способ ввода | Команда |
+| ---------- | -------------- | --------------------------- |
+| Windows    | CMD/PowerShell | `py manage.py migrate`      |
+| Unix\macOS | Terminal       | `python3 manage.py migrate` |
 
-`py manage.py migrate`
+**6. Запустить сервер разработки:**
 
-**macOS/Linux:**
-
-`python3 manage.py migrate`
-
-**6. Добавить суперпользователя для доступа в панель управления:**
-
-**Windows (CMD/PowerShell):**
-
-`py manage.py createsuperuser`
-
-**macOS/Linux:**
-
-`python3 manage.py createsuperuser`
-
-Имя пользователя `admin`
-Адрес электронной почты: `admin@example.com`
-Password: `admin`
-Password (again): `admin`
-Bypass password validation and create user anyway? [y/N]: y
-
-**7. Запустить сервер разработки:**
-
-**Windows (CMD/PowerShell):**
-
-`py manage.py runserver`
-
-**macOS/Linux:**
-
-`python3 manage.py runserver`
+| ОС | Способ ввода | Команда |
+| ---------- | -------------- | ----------------------------- |
+| Windows    | CMD/PowerShell | `py manage.py runserver`      |
+| Unix\macOS | Terminal       | `python3 manage.py runserver` |
 
 **8. Открыть в браузере:**
 
