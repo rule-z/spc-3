@@ -24,38 +24,38 @@
 **2. Создать виртуальное окружение:**
 
 | ОС | Способ ввода | Команда |
-| ---------- | -------------- | ----------------------- |
-| Windows    | CMD/PowerShell | `py -m venv .venv`      |
-| Unix\macOS | Terminal       | `python3 -m venv .venv` |
+| ---------- | ----------------------- | -------------------------------- |
+| Windows    | CMD/PowerShell          | `py -m venv .venv`               |
+| Unix\macOS | Terminal                | `python3 -m venv .venv`          |
 
 **3. Активировать виртуальное окружение:**
 
 | ОС | Способ ввода | Команда |
-| ---------- | -------------- | --------------------------- |
-| Windows    | CMD/PowerShell | `.venv\Scripts\activate`    |
-| Unix\macOS | Terminal       | `source .venv/bin/activate` |
+| ---------- | ----------------------- | -------------------------------- |
+| Windows    | CMD/PowerShell          | `.venv\Scripts\activate`         |
+| Unix\macOS | Terminal                | `source .venv/bin/activate`      |
 
 После активации в начале строки терминала появится `(.venv)`.
 
 **4. Установить зависимости:**
 
 | ОС | Способ ввода | Команда |
-| ------ | ----------------------- | -------------------------------- |
-| All    | CMD/PowerShell/Terminal |`pip install -r requirements.txt` |
+| ---------- | ----------------------- | -------------------------------- |
+| All        | CMD/PowerShell/Terminal |`pip install -r requirements.txt` |
 
 **5. Применить миграции — создать таблицы в базе данных SQLite:**
 
 | ОС | Способ ввода | Команда |
-| ---------- | -------------- | --------------------------- |
-| Windows    | CMD/PowerShell | `py manage.py migrate`      |
-| Unix\macOS | Terminal       | `python3 manage.py migrate` |
+| ---------- | ----------------------- | -------------------------------- |
+| Windows    | CMD/PowerShell          | `py manage.py migrate`           |
+| Unix\macOS | Terminal                | `python3 manage.py migrate`      |
 
 **6. Запустить сервер разработки:**
 
 | ОС | Способ ввода | Команда |
-| ---------- | -------------- | ----------------------------- |
-| Windows    | CMD/PowerShell | `py manage.py runserver`      |
-| Unix\macOS | Terminal       | `python3 manage.py runserver` |
+| ---------- | ----------------------- | -------------------------------- |
+| Windows    | CMD/PowerShell          | `py manage.py runserver`         |
+| Unix\macOS | Terminal                | `python3 manage.py runserver`    |
 
 **8. Открыть в браузере:**
 
