@@ -23,6 +23,12 @@
 
 **2. Создать виртуальное окружение:**
 
+**Windows (CMD/PowerShell):**
+
+`py -m venv .venv`
+
+**macOS/Linux:**
+
 `python -m venv .venv`
 
 **3. Активировать виртуальное окружение:**
@@ -43,11 +49,25 @@
 
 **5. Применить миграции — создать таблицы в базе данных SQLite:**
 
+**Windows (CMD/PowerShell):**
+
+`py manage.py makemigrations`
+
+`py manage.py migrate`
+
+**macOS/Linux:**
+
 `python manage.py makemigrations`
 
 `python manage.py migrate`
 
 **6. Запустить сервер разработки:**
+
+**Windows (CMD/PowerShell):**
+
+`py manage.py runserver`
+
+**macOS/Linux:**
 
 `python manage.py runserver`
 
