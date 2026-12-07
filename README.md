@@ -17,7 +17,7 @@
 
 **1. Клонировать репозиторий:**
 
-`git clone git@github.com:rule-z/spc-3.git`
+`git clone https://github.com/rule-z/spc-3.git`
 
 `cd spc-3`
 
