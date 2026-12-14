@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Редакторы и служебные файлы
+.idea/
+.vscode/
+.env
+*.log
+.DS_Store
+
+# Временные файлы SQLite
+*.sqlite3-journal
+
+# db.sqlite3 не игнорируем: демо-база хранится в репозитории намеренно.

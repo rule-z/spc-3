@@ -115,9 +115,24 @@ main {
     background-color: color-mix(in srgb, dodgerblue, black 10%);
 }
 
+.name-greeter_form-name-input:focus-visible,
+.button:focus-visible {
+    outline: 3px solid dodgerblue;
+    outline-offset: 2px;
+}
+
 .name-greeter_form-error {
     margin-bottom: 20px;
     
     font-size: 0.9em;
     color: #dc3545;
+}
+
+.name-greeter_message {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #e6f4ea;
+    font-size: 14px;
+    color: #1e4620;
 }
