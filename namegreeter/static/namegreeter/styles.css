@@ -58,6 +58,8 @@ main {
             
     font-size: 20px;
     line-height: 1.25;
+
+    word-wrap: break-word;
 }
 
 .name-greeter_form {
