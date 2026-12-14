@@ -1,7 +1,14 @@
 from django.db import models
-from django.utils import timezone
+
+# Максимальная длина имени из задания.
+NAME_MAX_LENGTH = 100
+
 
 class UserName(models.Model):
-    name = models.CharField(max_length=100)
+    """Поле имя для хранения введенного имени"""
+
+    name = models.CharField(max_length=NAME_MAX_LENGTH)
+
     def __str__(self):
+        """Имя в админке."""
         return self.name
